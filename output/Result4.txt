@@ -1,0 +1,101 @@
+================ TOKENS ================
+Tokens found: 59
+
+Token(CLASS, 'class', 1:1)
+Token(IDENTIFIER, 'Main', 1:7)
+Token(LBRACE, '{', 1:12)
+Token(PUBLIC, 'public', 3:5)
+Token(STATIC, 'static', 3:12)
+Token(VOID, 'void', 3:19)
+Token(MAIN, 'main', 3:24)
+Token(LPAREN, '(', 3:28)
+Token(STRING, 'String', 3:29)
+Token(LBRACKET, '[', 3:35)
+Token(RBRACKET, ']', 3:36)
+Token(IDENTIFIER, 'args', 3:38)
+Token(RPAREN, ')', 3:42)
+Token(LBRACE, '{', 3:44)
+Token(RBRACE, '}', 5:5)
+Token(RBRACE, '}', 6:1)
+Token(ABSTRACT, 'abstract', 8:1)
+Token(CLASS, 'class', 8:10)
+Token(IDENTIFIER, 'Animal', 8:16)
+Token(LBRACE, '{', 8:23)
+Token(ABSTRACT, 'abstract', 10:5)
+Token(VOID, 'void', 10:14)
+Token(IDENTIFIER, 'speak', 10:19)
+Token(LPAREN, '(', 10:24)
+Token(RPAREN, ')', 10:25)
+Token(SEMICOLON, ';', 10:26)
+Token(RBRACE, '}', 11:1)
+Token(CLASS, 'class', 13:1)
+Token(IDENTIFIER, 'Dog', 13:7)
+Token(LBRACE, '{', 13:11)
+Token(null, '@Override', 15:5)
+Token(PUBLIC, 'public', 16:5)
+Token(VOID, 'void', 16:12)
+Token(IDENTIFIER, 'run', 16:17)
+Token(LPAREN, '(', 16:20)
+Token(RPAREN, ')', 16:21)
+Token(LBRACE, '{', 16:23)
+Token(INT, 'int', 18:9)
+Token(IDENTIFIER, 'age', 18:13)
+Token(EQ, '=', 18:17)
+Token(INTEGER_LITERAL, '2', 18:19)
+Token(SEMICOLON, ';', 18:20)
+Token(RBRACE, '}', 19:5)
+Token(RBRACE, '}', 20:1)
+Token(INTERFACE, 'interface', 21:1)
+Token(IDENTIFIER, 'Runnable', 21:11)
+Token(LBRACE, '{', 21:20)
+Token(INT, 'int', 23:5)
+Token(IDENTIFIER, 'SIZE', 23:9)
+Token(EQ, '=', 23:14)
+Token(INTEGER_LITERAL, '10', 23:16)
+Token(SEMICOLON, ';', 23:18)
+Token(VOID, 'void', 25:5)
+Token(IDENTIFIER, 'run', 25:10)
+Token(LPAREN, '(', 25:13)
+Token(RPAREN, ')', 25:14)
+Token(SEMICOLON, ';', 25:15)
+Token(RBRACE, '}', 26:1)
+Token(EOF, '<EOF>', 26:2)
+
+Parsing completed successfully.
+
+Symbol Table
+=====================================================================
+Index Name            Kind            Type            Scope           Initial Value  
+---------------------------------------------------------------------
+0     Main            class           N/A             GLOBAL          N/A            
+1     main            method          void            Main            N/A            
+2     args            parameter       String[]        Main::main      N/A            
+3     Animal          class           class           GLOBAL          N/A            
+4     speak           method          void            Animal          N/A            
+5     Dog             class           class           GLOBAL          N/A            
+6     run             method          void            Dog             N/A            
+7     age             variable        int             run             2              
+8     Runnable        interface       interface       GLOBAL          N/A            
+9     SIZE            field           int             Runnable        10             
+10    run             method          void            Runnable        N/A            
+=====================================================================
+Symbol Table Scope Structure
+=====================================================================
+Scope: GLOBAL (full: GLOBAL)
+ - [class] Main (scope: GLOBAL)
+ - [class] Animal (scope: GLOBAL)
+ - [class] Dog (scope: GLOBAL)
+ - [interface] Runnable (scope: GLOBAL)
+  Scope: Main (full: Main)
+       - [method] main -> void (scope: Main) (public)
+            Parameters:
+                -args : String[]
+        Scope: main (full: Main::main)
+                 - [parameter] args : String[] (scope: Main::main) (index in symbol table : 2) (local)
+  Scope: Animal (full: Animal)
+       - [method] speak -> void (scope: Animal) (public)
+  Scope: Dog (full: Dog)
+       - [method] run -> void (scope: Dog) (public)
+        Scope: run (full: Dog::run)
+  Scope: Runnable (full: Runnable)
+       - [method] run -> void (scope: Runnable) (public)

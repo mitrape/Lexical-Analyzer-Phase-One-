@@ -1,0 +1,117 @@
+================ TOKENS ================
+Tokens found: 74
+
+Token(CLASS, 'class', 1:1)
+Token(IDENTIFIER, 'Main', 1:7)
+Token(LBRACE, '{', 1:12)
+Token(PUBLIC, 'public', 3:5)
+Token(STATIC, 'static', 3:12)
+Token(VOID, 'void', 3:19)
+Token(MAIN, 'main', 3:24)
+Token(LPAREN, '(', 3:28)
+Token(STRING, 'String', 3:29)
+Token(LBRACKET, '[', 3:35)
+Token(RBRACKET, ']', 3:36)
+Token(IDENTIFIER, 'args', 3:38)
+Token(RPAREN, ')', 3:42)
+Token(LBRACE, '{', 3:44)
+Token(INT, 'int', 5:9)
+Token(IDENTIFIER, 'x', 5:13)
+Token(EQ, '=', 5:15)
+Token(INTEGER_LITERAL, '0', 5:17)
+Token(SEMICOLON, ';', 5:18)
+Token(WHILE, 'while', 7:9)
+Token(LPAREN, '(', 7:15)
+Token(IDENTIFIER, 'x', 7:16)
+Token(LT, '<', 7:18)
+Token(INTEGER_LITERAL, '5', 7:20)
+Token(RPAREN, ')', 7:21)
+Token(LBRACE, '{', 7:23)
+Token(INT, 'int', 9:13)
+Token(IDENTIFIER, 'y', 9:17)
+Token(EQ, '=', 9:19)
+Token(INTEGER_LITERAL, '10', 9:21)
+Token(SEMICOLON, ';', 9:23)
+Token(LBRACE, '{', 11:13)
+Token(INT, 'int', 12:17)
+Token(IDENTIFIER, 'z', 12:21)
+Token(EQ, '=', 12:23)
+Token(INTEGER_LITERAL, '20', 12:25)
+Token(SEMICOLON, ';', 12:27)
+Token(RBRACE, '}', 13:13)
+Token(IDENTIFIER, 'x', 15:13)
+Token(EQ, '=', 15:15)
+Token(IDENTIFIER, 'x', 15:17)
+Token(PLUS, '+', 15:19)
+Token(INTEGER_LITERAL, '1', 15:21)
+Token(SEMICOLON, ';', 15:22)
+Token(RBRACE, '}', 16:9)
+Token(RBRACE, '}', 17:5)
+Token(RBRACE, '}', 18:1)
+Token(CLASS, 'class', 20:1)
+Token(IDENTIFIER, 'MathUtil', 20:7)
+Token(LBRACE, '{', 20:16)
+Token(PUBLIC, 'public', 22:5)
+Token(INT, 'int', 22:12)
+Token(IDENTIFIER, 'add', 22:16)
+Token(LPAREN, '(', 22:19)
+Token(INT, 'int', 22:20)
+Token(IDENTIFIER, 'a', 22:24)
+Token(null, ',', 22:25)
+Token(INT, 'int', 22:27)
+Token(IDENTIFIER, 'b', 22:31)
+Token(RPAREN, ')', 22:32)
+Token(LBRACE, '{', 22:34)
+Token(INT, 'int', 24:9)
+Token(IDENTIFIER, 'result', 24:13)
+Token(EQ, '=', 24:20)
+Token(IDENTIFIER, 'a', 24:22)
+Token(PLUS, '+', 24:24)
+Token(IDENTIFIER, 'b', 24:26)
+Token(SEMICOLON, ';', 24:27)
+Token(RETURN, 'return', 26:9)
+Token(IDENTIFIER, 'result', 26:16)
+Token(SEMICOLON, ';', 26:22)
+Token(RBRACE, '}', 27:5)
+Token(RBRACE, '}', 28:1)
+Token(EOF, '<EOF>', 28:2)
+
+Parsing completed successfully.
+
+Symbol Table
+=====================================================================
+Index Name            Kind            Type            Scope           Initial Value  
+---------------------------------------------------------------------
+0     Main            class           N/A             GLOBAL          N/A            
+1     main            method          void            Main            N/A            
+2     args            parameter       String[]        Main::main      N/A            
+3     x               variable        int             main            0              
+4     y               variable        int             BLOCK           10             
+5     z               variable        int             BLOCK           20             
+6     MathUtil        class           class           GLOBAL          N/A            
+7     add             method          int             MathUtil        N/A            
+8     a               parameter       int             add             N/A            
+9     b               parameter       int             add             N/A            
+10    result          variable        int             add             a+b            
+=====================================================================
+Symbol Table Scope Structure
+=====================================================================
+Scope: GLOBAL (full: GLOBAL)
+ - [class] Main (scope: GLOBAL)
+ - [class] MathUtil (scope: GLOBAL)
+  Scope: Main (full: Main)
+       - [method] main -> void (scope: Main) (public)
+            Parameters:
+                -args : String[]
+        Scope: main (full: Main::main)
+                 - [parameter] args : String[] (scope: Main::main) (index in symbol table : 2) (local)
+              Scope: BLOCK (full: main::BLOCK)
+                    Scope: BLOCK (full: BLOCK::BLOCK)
+  Scope: MathUtil (full: MathUtil)
+       - [method] add -> int (scope: MathUtil) (public)
+            Parameters:
+                -a : int
+                -b : int
+        Scope: add (full: MathUtil::add)
+                 - [parameter] a : int (scope: MathUtil::add) (index in symbol table : 8) (local)
+                 - [parameter] b : int (scope: MathUtil::add) (index in symbol table : 9) (local)

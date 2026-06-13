@@ -1,0 +1,28 @@
+class Main {
+
+    public static void main(String[] args) {
+
+        int x = 0;
+
+        while (x < 5) {
+
+            int y = 10;
+
+            {
+                int z = 20;
+            }
+
+            x = x + 1;
+        }
+    }
+}
+
+class MathUtil {
+
+    public int add(int a, int b) {
+
+        int result = a + b;
+
+        return result;
+    }
+}

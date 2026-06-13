@@ -1,0 +1,19 @@
+class Main {
+
+    public static void main(String[] args) {
+
+        int x = 5;
+
+        print("Hello");
+    }
+}
+
+class Student {
+
+    private int id;
+
+    public void show() {
+
+        int local = 10;
+    }
+}
